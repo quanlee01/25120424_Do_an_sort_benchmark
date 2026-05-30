@@ -35,7 +35,7 @@ int main(int argc, char* argv[]) {
     int n = 0;
     if (prob == "int" || prob == "strlexi") {
         n = 100000;
-    } else if (prob == "strlenlexi" || prob == "strlenelxi") {
+    } else if (prob == "strlenlexi") {
         n = 10000; 
     } else {
         return 1;
